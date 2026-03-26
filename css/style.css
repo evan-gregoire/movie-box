@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto:400,700");
+@import url("components/container.css");
+@import url("components/card.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/search.css");
+@import url("components/footer.css");
+@import url("components/progress.css");
+
+body {
+  background-color: #14181C; 
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.section-title {
+  color: white; 
+  margin-top: 40px;
+  margin-bottom: 20px;
+}

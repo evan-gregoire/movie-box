@@ -1,0 +1,41 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../../images/banner-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0; 
+  text-align: center;
+  position: relative; 
+}
+
+.banner h1 {
+  color: white;
+  font-size: 50px;
+  margin: 0 0 10px 0;
+}
+
+.banner h2 {
+  color: white;
+  font-size: 24px;
+  font-weight: lighter;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.btn-sign-in {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  border: 2px solid white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-sign-in:hover {
+  background-color: white;
+  color: #183153; 
+}

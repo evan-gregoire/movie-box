@@ -1,0 +1,28 @@
+.progress-screen {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.progress-icon {
+  font-size: 80px;
+  color: #f5c518;
+  margin-bottom: 20px;
+}
+
+.progress-title {
+  color: white;
+  font-size: 48px;
+  margin: 0 0 10px 0;
+}
+
+.progress-text {
+  color: #8b9bb4;
+  font-size: 20px;
+  margin-bottom: 40px;
+  max-width: 500px;
+}

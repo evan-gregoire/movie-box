@@ -1,0 +1,40 @@
+.card-movie {
+  background-color: #2C3440;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  display: flex; 
+  align-items: center;  
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+
+.card-movie:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.card-movie img {
+  width: 110px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-info {
+  flex-grow: 1; 
+  padding-left: 30px; 
+}
+
+.card-movie h3 {
+  color: #FFFFFF; 
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.stars {
+  color: #f5c518;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
